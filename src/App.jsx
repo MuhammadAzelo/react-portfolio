@@ -8,7 +8,7 @@ function App() {
           <div className="animate__animated animate__fadeInUp animate__delay-3s">
             <div className="flex item-center gap-3 mb-6 bg-zinc-800 w-fit p-4 rounded-2xl">
               <img src={DataImage.HeroImage} alt="Hero Image" className="w-10 rounded md" loading="lazy" />
-              <q>Setiap baris kode adalah investasi untuk masa depan, dan setiap kesalahan adalah bagian dari proses menuju kesempurnaan.</q>
+              <q>Belajar tanpa henti, berkembang tanpa batas.🙌</q>
             </div>
             <h1 className="text-5xl/tight font-bold mb-6">Hi, Saya Muhammad Azelo</h1>
             <p className="text-base/loose mb-6 opacity-50">Saya memiliki ketertarikan dalam bidang Programming dan Design, khususnya dalam pengembangan website serta pembuatan desain visual seperti poster, pamflet, dan banner. Minat saya terhadap bidang ini telah saya tekuni selama lebih dari 1 tahun. Selama waktu tersebut, saya terus belajar, berlatih, dan mengembangkan kemampuan untuk menghasilkan karya yang tidak hanya menarik secara visual tetapi juga fungsional.</p>
